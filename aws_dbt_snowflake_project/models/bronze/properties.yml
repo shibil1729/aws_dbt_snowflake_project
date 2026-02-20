@@ -1,0 +1,11 @@
+models:
+  - name: bronze_bookings
+    config:
+      materialized: table
+  - name: bronze_listigns
+    config:
+      materialized: table
+  - name: bronze_hosts
+    config:
+      materialized: table
+      
